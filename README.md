@@ -34,3 +34,8 @@
 | 8 | Live AJAX Search (Fetch API) | Type `RAE` in vehicle search box | `GET index.php?route=api-vehicles&q=RAE` returns JSON; table updates without reload | Pass |
 | 9 | Referential Integrity (`ON DELETE RESTRICT`) | Admin tries to delete `Standard Monthly` plan (in use) | MySQL blocks deletion; app catches `PDOException` and shows friendly alert | Pass |
 | 10 | Security (XSS, SQLi & CSRF) | Enter `<script>alert(1)</script>` or `' OR '1'='1` or submit without CSRF token | XSS escaped via `htmlspecialchars()`, SQLi neutralized by PDO prepared statements, invalid CSRF returns 403 | Pass |
+
+
+
+
+
